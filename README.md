@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-COCB980731HBCRBR03
+COCB980731HBCRBR03
